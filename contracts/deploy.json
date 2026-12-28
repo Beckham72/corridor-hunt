@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "CorridorHunt827f",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "publisher_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
